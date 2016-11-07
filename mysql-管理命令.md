@@ -21,7 +21,7 @@
 
 --- 收回用户权限:revoke select on db.table from 'test'@'localhost'
 
---- 数据库备份:mysqldump -uroot -p dbname> D:/backup/backup.sql
+--- 数据库备份:mysqldump -uroot -p dbname > D:/backup/backup.sql
 
 --- 多个数据库备份:mysqldump -uroot -p --databases test xuanke > D:/backup/duoshujukubackup.sql
 
