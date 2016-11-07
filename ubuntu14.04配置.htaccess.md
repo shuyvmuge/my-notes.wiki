@@ -1,4 +1,4 @@
-<h3>Ubuntu14.04下配置Apache 支持.htaccess 文件重写路由<h3>
+<h3>ubuntu14.04下配置Apache 支持.htaccess 文件重写路由<h3>
 
 <pre>
 
