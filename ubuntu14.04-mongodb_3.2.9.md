@@ -1,4 +1,4 @@
-<h3>在Ubuntu 14.04服务器主机上安装mongodb_3.2.9，并添加php mongodb扩展</h3>
+<h3>在ubuntu 14.04服务器主机上安装mongodb_3.2.9，并添加php mongodb扩展</h3>
 
 <pre>
 
