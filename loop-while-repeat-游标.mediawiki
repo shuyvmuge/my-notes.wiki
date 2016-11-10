@@ -1,0 +1,49 @@
+<h3>存储过程中使用loop-while-repeat遍历游标示例</h3>
+<pre>
+DELIMITER //
+CREATE PROCEDURE useCursor()
+BEGIN
+DECLARE tmpName VARCHAR(20) DEFAULT "";
+DECLARE allName VARCHAR(255) DEFAULT "";
+--定义游标
+DECLARE cur1 CURSOR FOR SELECT sname FROM curs ;
+--捕获异常
+DECLARE CONTINUE HANDLER FOR SQLSTATE '02000' SET tmpName=NULL;
+打开游标
+OPEN cur1;
+--获取游标中的一条记录集
+FETCH cur1 INTO tmpName;
+
+--while 循环
+WHILE (tmpName IS NOT NULL)
+DO
+SET tmpName=CONCAT(tmpName,';');
+SET allName=CONCAT (allName,tmpName);
+FETCH cur1 INTO tmpName;
+END WHILE;
+
+/**
+--repeat 循环
+REPEAT
+SET tmpName=CONCAT(tmpName,',');
+SET allName=CONCAT(allName,tmpName);
+FETCH cur1 INTO tmpName;
+UNTIL(tmpName IS NULL )
+END REPEAT;
+*/
+/**
+--loop 循环
+myloop:
+SET tmpName=CONCAT(tmpName,',');
+SET allName=CONCAT(allName,tmpName);
+FETCH cur1 INTO tmpName;
+IF(tmpName IS NULL) THEN
+LEAVE LOOP;
+END IF;
+END LOOP;
+*/
+--开闭游标
+CLOSE cur1;
+SELECT allName;
+END;//
+</pre>
