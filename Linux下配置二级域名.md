@@ -8,9 +8,12 @@
 
 2.配置Apache
   ①在在需要的目录下建立站点目录文件夹，例如：bbs
-  ②在 /etc/apache2/sites-available 下建立二级域名要访问的站点可访问文件，例如000-bbs.conf, (默认访问为000-default.conf，可以将默认
-   访问文件复制修改为000-bbs.conf)，在文件里添加ServerName 例如：bbs.pls666.cn，修改DocumentRoot 例如：/var/www/bbs/(①中建立的目路径)
-  ③进入 /etc/apache2/sites-enabled 建立连接以启动服务例如：sudo ln -s ../sites-available/000-bbs.conf
+  ②在 /etc/apache2/sites-available 下建立二级域名要访问的站点可访问文件，
+   例如000-bbs.conf, (默认访问为000-default.conf，可以将默认访问文件复制修改为000-bbs.conf)，
+   在文件里添加ServerName 例如：bbs.pls666.cn，
+   修改DocumentRoot 例如：/var/www/bbs/(①中建立的目路径)
+  ③进入 /etc/apache2/sites-enabled 建立连接以启用服务
+   例如：sudo ln -s ../sites-available/000-bbs.conf
   ④重启Apache
 
 3.成功！
