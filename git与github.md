@@ -1,4 +1,4 @@
-<h1>git与github的基本使用<h1>
+<h1>git与github的基本使用</h1>
 <pre>
 
 1.创建项目目录
