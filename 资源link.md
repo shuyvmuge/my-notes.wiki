@@ -12,4 +12,6 @@
 <a href="http://www.mob.com/#/">shareSDK：http://www.mob.com/#/</a>
 
 <a href="https://github.com/Microsoft/msphpsql/releases">php_sqlsrv和php_pdo_sqlsrv扩展下载</a>
+
+<a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=36434">ODBC驱动下载</a>
 </pre>
