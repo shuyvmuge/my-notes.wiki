@@ -1,0 +1,2 @@
+导出`mongoexport --host 127.0.0.1 --port 27017 --db test -u test -p 123456 --authenticationDatabase=admin  --collection cn --out  D:/data/dump/cn.json`
+导入`mongoimport --host 127.0.0.1 --port 27017 -u test -p 123456 --authenticationDatabase=admin --db test -c aac --type json --file D:\data\dump\cn.json`
