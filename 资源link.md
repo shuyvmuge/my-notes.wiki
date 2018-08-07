@@ -15,5 +15,5 @@
 
 <a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=36434">ODBC驱动下载</a>
 
-<a href="https://oneinstack.com/autoinstall/">web 开发环境快速安装</a>
+<a href="https://oneinstack.com/auto/">web 开发环境快速安装</a>
 </pre>
